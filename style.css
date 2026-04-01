@@ -1,0 +1,10 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+#gamesGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
