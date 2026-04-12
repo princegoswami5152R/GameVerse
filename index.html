@@ -1,19 +1,55 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <title>GameVerse</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NBA Player Finder</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-    <nav>
-        <h1>GameVerse</h1>
-    </nav>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="hero-tag">BallDontLie NBA Directory</p>
+      <h1>Explore NBA Players</h1>
+      <p class="hero-text">
+        Search players, narrow them by position, and sort the list instantly.
+      </p>
+    </header>
 
-    <div id="gamesGrid"></div>
+    <section class="controls">
+      <div class="control-group">
+        <label for="searchInput">Search player</label>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Type a first or last name"
+        />
+      </div>
 
-    <script src="script.js"></script>
+      <div class="control-group">
+        <label for="positionFilter">Filter by position</label>
+        <select id="positionFilter">
+          <option value="all">All Positions</option>
+          <option value="G">Guard (G)</option>
+          <option value="F">Forward (F)</option>
+          <option value="C">Center (C)</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="sortSelect">Sort by name</label>
+        <select id="sortSelect">
+          <option value="az">Name A-Z</option>
+          <option value="za">Name Z-A</option>
+        </select>
+      </div>
+    </section>
+
+    <p id="statusMessage" class="status-message">Loading players...</p>
+
+    <section id="playersContainer" class="players-grid"></section>
+  </div>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
