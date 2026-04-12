@@ -1,40 +1,26 @@
-# GameVerse
-# 🎮 GameVerse - Game Info App
+🏀 GameVerse - NBA Player Finder
+📌 Project Description
 
-## 📌 Project Description
+GameVerse is a web app that allows users to explore NBA players using a public API. Users can search, filter, and sort players in a clean and responsive interface.
 
-GameVerse is a web application that allows users to explore information about video games using a public API. Users can search for games, view ratings, release dates, and other details in a clean and interactive interface.
+🚀 Features
+🔍 Search players by name
+🎯 Filter by position (G, F, C)
+🔤 Sort players (A–Z / Z–A)
+🏀 View player details (team, position, conference)
+📱 Responsive design
+🔗 API Used
 
----
+Uses the NBA Player API via balldontlie
 
-## 🚀 Features
+Endpoint:
 
-* 🔍 Search for games by name
-* 📊 Sort games by rating or release date
-* 🎮 Display game details (name, image, rating, release date)
-* 📱 Responsive design for mobile, tablet, and desktop
-
----
-
-## 🔗 API Used
-
-This project uses the **RAWG Video Games API** to fetch real-time game data.
-
----
-
-## 🛠 Technologies Used
-
-* HTML
-* CSS
-* JavaScript
-* Fetch API
-
----
-
-
-
-## 👨‍💻 Author
+https://api.balldontlie.io/v1/players
+🛠 Technologies
+HTML
+CSS
+JavaScript
+Fetch API
+👨‍💻 Author
 
 Prince Goswami
-
----
